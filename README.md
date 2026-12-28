@@ -11,7 +11,7 @@
 
 ---
 <h2 align="center">About Me</h2>
-- 🌱 I’m currently learning <b>NET Framework ,HTML,CSS,JAVA SCRIPT JAVA , C# , OOP , PHP , SQL at Advanced Technological Institute Galle</b>
+- 🌱 I’m currently  working as an Intern at<<b> Enrich Arcane</b>and learning React, Laravel, Server Handling, PHP , React Native, Mobile Development
 
 - 👨‍💻 All of my projects are available at [https://dimuthushalinda-portfolio.vercel.app/](https://dimuthushalinda-portfolio.vercel.app/)
 
