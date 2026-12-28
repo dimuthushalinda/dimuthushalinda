@@ -11,40 +11,11 @@
 
 ---
 <h2 align="center">About Me</h2>
-dimuthu@scopy ──────────────────────────────────────────────────────────────
-. OS:............................................................... Windows
-. Role:............................................. Intern at Enrich Arcane
-. Education:............................................... HNDIT, ATI Galle
-. Interests:......................... UI/UX, Web Development, Graphic Design
-. IDE:.............................................................. VS Code
 
-. Languages.Programming:.......... JavaScript, TypeScript, PHP, Python, Java
-. Languages.Programming:................................... C, C++, C#, Dart
-. Languages.Computer:........................................... HTML5, CSS3
-. Languages.Real:.......................................... Sinhala, English
+<p align="center">
+  <img src="about-me.svg" alt="About Dimuthu Shalinda: intern at Enrich Arcane, full-stack web and mobile developer" width="100%" />
+</p>
 
-. Stack.Web:................... React, Next.js, Angular, Tailwind, Bootstrap
-. Stack.Backend:.................. Laravel, Spring, Node.js, NestJS, FastAPI
-. Stack.Mobile:................................. React Native, Flutter, Expo
-. Stack.Database:.................... MySQL, PostgreSQL, MongoDB, SQL Server
-. Stack.Database:................................ SQLite, Supabase, Firebase
-. Tools:................................ Git, GitHub, GitLab, Vercel, Docker
-. Design:..................................... Figma, Photoshop, Illustrator
-
-. Hobbies.Software:............... Open Source, Exploring New Tech, Blogging
-. Hobbies.Hardware:................................................. Arduino
-
-- Projects ─────────────────────────────────────────────────────────────────
-. ConstructAi:.......................... AI construction management platform
-. HNDIT.SmartLab:.................................... AI e-learning platform
-. Bite.Bloom:.................................... Sri Lankan food storefront
-. Quiz.Blitz:................................. Trivia with live leaderboards
-
-- Contact ──────────────────────────────────────────────────────────────────
-. Email:...................................... dimuthushalinda0404@gmail.com
-. LinkedIn:................................................ dimuthu-shalinda
-. Instagram:.................................................. dimu2shalinda
-  
 <h2 align="center">Connect with me</h2>
 <p align="center">
 <a href="https://linkedin.com/in/dimuthu-shalinda" target="_blank"><img align="center" src="https://raw.githubusercontent.com/nimesh-1234/skill-icons/main/icons/LinkedIn.svg" alt="LinkedIn" height="30" width="40" /></a>
