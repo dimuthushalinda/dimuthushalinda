@@ -42,14 +42,13 @@
 <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/Figma-Dark.svg" alt="figma" width="40" height="40"/> </a>
 <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/HTML.svg" alt="html5" width="40" height="40"/> </a> 
 <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/Illustrator.svg" alt="illustrator" width="40" height="40"/> </a>
-<a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/Java-Dark.svg" alt="java" width="40" height="40"/> </a>
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/JavaScript.svg" alt="javascript" width="40" height="40"/> </a>
 <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/MySQL-Dark.svg" alt="mysql" width="40" height="40"/> </a>
 <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/Photoshop.svg" alt="photoshop" width="40" height="40"/> </a>
 <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/PHP-Dark.svg" alt="php" width="40" height="40"/> </a>
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/Python-Dark.svg" alt="python" width="40" height="40"/> </a>
 <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/React-Dark.svg" alt="react" width="40" height="40"/> </a>
 <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/TypeScript.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<br>
   #### Frontend & Design
   <img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,figma" alt="Frontend & Design" />
   
@@ -82,3 +81,8 @@
     <img height="180em" src="https://github-readme-stats-seven-neon-66.vercel.app/api/top-langs/?username=dimuthushalinda&layout=compact&langs_count=8&theme=algolia"/>
   </a>
 </p>
+
+<!-- GitHub Activity Graph -->
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dimuthushalinda&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
+</div>
