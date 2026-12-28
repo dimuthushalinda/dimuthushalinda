@@ -30,8 +30,6 @@
 <br><br>
 <!-- Technologies -->
 <div align="center">
-  <h2>💻 Stack Technique</h2>
-  
 <h2>Languages & Tools</h2>
   <img src="https://skillicons.dev/icons?i=py,js,angular,java,spring" alt="Languages & Frameworks" />
   <p align="center"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/Arduino.svg" alt="arduino" width="40" height="40"/> </a>
