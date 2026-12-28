@@ -12,10 +12,6 @@
 ---
 <h2 align="center">About Me</h2>
 
-<p align="center">
-  <img src="about-me.svg" alt="About Dimuthu Shalinda: intern at Enrich Arcane, full-stack web and mobile developer" width="100%" />
-</p>
-
 <h2 align="center">Connect with me</h2>
 <p align="center">
 <a href="https://linkedin.com/in/dimuthu-shalinda" target="_blank"><img align="center" src="https://raw.githubusercontent.com/nimesh-1234/skill-icons/main/icons/LinkedIn.svg" alt="LinkedIn" height="30" width="40" /></a>
