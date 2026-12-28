@@ -15,6 +15,15 @@
 <p align="center">
   <img src="about-me.svg" alt="About Dimuthu Shalinda: intern at Enrich Arcane, full-stack web and mobile developer" width="100%" />
 </p>
+<p align="center">
+  <a href="https://github.com/dimuthushalinda"><img src="btn-github.svg" alt="GitHub" width="13%" /></a>
+  <a href="https://www.linkedin.com/in/dimuthu-shalinda/"><img src="btn-linkedin.svg" alt="LinkedIn" width="13%" /></a>
+  <a href="https://www.facebook.com/share/1FwYr4nqBB/"><img src="btn-facebook.svg" alt="Facebook" width="13%" /></a>
+  <a href="https://www.instagram.com/dimu2shalinda"><img src="btn-instagram.svg" alt="Instagram" width="13%" /></a>
+  <a href="mailto:dimuthushalinda0404@gmail.com"><img src="btn-email.svg" alt="Email" width="13%" /></a>
+  <a href="https://dimuthushalinda-portfolio.vercel.app/"><img src="btn-portfolio.svg" alt="Portfolio" width="13%" /></a>
+  <a href="https://dimuthushalinda-portfolio.vercel.app/assets/resume.pdf"><img src="btn-resume.svg" alt="Resume" width="13%" /></a>
+</p>
 
 <h2 align="center">Connect with me</h2>
 <p align="center">
