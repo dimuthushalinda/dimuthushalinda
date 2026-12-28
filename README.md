@@ -11,15 +11,39 @@
 
 ---
 <h2 align="center">About Me</h2>
-- 🌱 I’m currently  working as an Intern at<<b> Enrich Arcane</b>and learning React, Laravel, Server Handling, PHP , React Native, Mobile Development
+dimuthu@scopy ──────────────────────────────────────────────────────────────
+. OS:............................................................... Windows
+. Role:............................................. Intern at Enrich Arcane
+. Education:............................................... HNDIT, ATI Galle
+. Interests:......................... UI/UX, Web Development, Graphic Design
+. IDE:.............................................................. VS Code
 
-- 👨‍💻 All of my projects are available at [https://dimuthushalinda-portfolio.vercel.app/](https://dimuthushalinda-portfolio.vercel.app/)
+. Languages.Programming:.......... JavaScript, TypeScript, PHP, Python, Java
+. Languages.Programming:................................... C, C++, C#, Dart
+. Languages.Computer:........................................... HTML5, CSS3
+. Languages.Real:.......................................... Sinhala, English
 
-- 📫 How to reach me **dimuthushalinda0404@gmail.com**
+. Stack.Web:................... React, Next.js, Angular, Tailwind, Bootstrap
+. Stack.Backend:.................. Laravel, Spring, Node.js, NestJS, FastAPI
+. Stack.Mobile:................................. React Native, Flutter, Expo
+. Stack.Database:.................... MySQL, PostgreSQL, MongoDB, SQL Server
+. Stack.Database:................................ SQLite, Supabase, Firebase
+. Tools:................................ Git, GitHub, GitLab, Vercel, Docker
+. Design:..................................... Figma, Photoshop, Illustrator
 
-- 📄 Know about my experiences [https://dimuthushalinda-portfolio.vercel.app/assets/resume.pdf](https://dimuthushalinda-portfolio.vercel.app/assets/resume.pdf)
+. Hobbies.Software:............... Open Source, Exploring New Tech, Blogging
+. Hobbies.Hardware:................................................. Arduino
 
-- ⚡ Fun fact **Call me as Scopy**
+- Projects ─────────────────────────────────────────────────────────────────
+. ConstructAi:.......................... AI construction management platform
+. HNDIT.SmartLab:.................................... AI e-learning platform
+. Bite.Bloom:.................................... Sri Lankan food storefront
+. Quiz.Blitz:................................. Trivia with live leaderboards
+
+- Contact ──────────────────────────────────────────────────────────────────
+. Email:...................................... dimuthushalinda0404@gmail.com
+. LinkedIn:................................................ dimuthu-shalinda
+. Instagram:.................................................. dimu2shalinda
   
 <h2 align="center">Connect with me</h2>
 <p align="center">
