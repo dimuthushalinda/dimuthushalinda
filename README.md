@@ -28,8 +28,13 @@
 <a href="https://instagram.com/https://www.instagram.com/dimu2shalinda?igsh=MXYzc2ZsZGRxMjk5Yw==" target="_blank"><img align="center" src="https://raw.githubusercontent.com/nimesh-1234/skill-icons/main/icons/Instagram.svg" alt="Instagram" height="30" width="40" /></a>
 </p>
 <br><br>
-<h2 align="center">Languages and Tools</h2>
-<p align="center"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/Arduino.svg" alt="arduino" width="40" height="40"/> </a>
+<!-- Technologies -->
+<div align="center">
+  <h2>💻 Stack Technique</h2>
+  
+  #### Languages & Tools
+  <img src="https://skillicons.dev/icons?i=py,js,angular,java,spring" alt="Languages & Frameworks" />
+  <p align="center"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/Arduino.svg" alt="arduino" width="40" height="40"/> </a>
 <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/C.svg" alt="c" width="40" height="40"/> </a> 
 <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/CPP.svg" alt="cplusplus" width="40" height="40"/> </a>
 <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/CS.svg" alt="csharp" width="40" height="40"/> </a> 
@@ -45,6 +50,19 @@
 <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/Python-Dark.svg" alt="python" width="40" height="40"/> </a>
 <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/React-Dark.svg" alt="react" width="40" height="40"/> </a>
 <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/TypeScript.svg" alt="typescript" width="40" height="40"/> </a> </p>
+  #### Frontend & Design
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,figma" alt="Frontend & Design" />
+  
+  #### Databases
+  <p>
+    <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+    <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" />
+    <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" />
+  </p>
+
+  #### Outils & Plateformes
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,vercel," alt="Tools & Platforms" />
+  
 <br><br>
 <h2 align="center">GitHub Analytics</h2>
 
