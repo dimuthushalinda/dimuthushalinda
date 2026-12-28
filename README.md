@@ -32,7 +32,7 @@
 <div align="center">
   <h2>💻 Stack Technique</h2>
   
-  #### Languages & Tools
+<h2>Languages & Tools</h2>
   <img src="https://skillicons.dev/icons?i=py,js,angular,java,spring" alt="Languages & Frameworks" />
   <p align="center"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/Arduino.svg" alt="arduino" width="40" height="40"/> </a>
 <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/C.svg" alt="c" width="40" height="40"/> </a> 
@@ -48,18 +48,18 @@
 <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/PHP-Dark.svg" alt="php" width="40" height="40"/> </a>
 <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/React-Dark.svg" alt="react" width="40" height="40"/> </a>
 <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://github.com/nimesh-1234/skill-icons/blob/main/icons/TypeScript.svg" alt="typescript" width="40" height="40"/> </a> </p>
-<br>
-  #### Frontend & Design
+<br><br>
+<h2>Frontend & Design</h2>
   <img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,figma" alt="Frontend & Design" />
   
-  #### Databases
+<h2>Databases</h2>
   <p>
     <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
     <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" />
     <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" />
   </p>
 
-  #### Outils & Plateformes
+<h2>Outils & Plateformes</h2>
   <img src="https://skillicons.dev/icons?i=git,github,gitlab,vercel," alt="Tools & Platforms" />
   
 <br><br>
